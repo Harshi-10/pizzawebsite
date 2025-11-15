@@ -1,0 +1,200 @@
+/* Using a general reset to start clean */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Base styles for the entire page */
+body {
+    font-family: 'Playfair Display', serif; /* A close font family */
+    color: #333;
+    padding: 0 5%; /* General padding for the content */
+}
+
+/* --- 1. Navbar Section (Flexbox) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+.navbar > h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #c00c2a; /* Domino's red */
+}
+
+.navbar > .nav-links {
+    display: flex; /* Apply flex to the container of links */
+    gap: 20px;
+    /* Use combinator: Select direct <p> children of .nav-links */
+}
+.nav-links > p { 
+    font-size: 14px;
+    font-weight: 700;
+    color: #555;
+    cursor: pointer;
+}
+
+.download-btn {
+    background-color: #c00c2a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+/* --- 2. Top Section (Grid) --- */
+.top-section > h2 {
+    font-size: 20px;
+    margin: 30px 0 15px 0;
+    font-weight: 400;
+}
+
+.pizza-cards {
+    display: grid;
+    /* 3 columns of equal width */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 15px;
+}
+
+/* Use combinator: Select direct div.card children of .pizza-cards */
+.pizza-cards > .card {
+    background-color: #c00c2a; /* Red background for cards */
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+/* Select img, h3, p, button inside any .card */
+.card > img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Make images circular */
+    margin-bottom: 15px;
+    border: 5px solid white; /* White border for the image */
+}
+
+.card > h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.card > p {
+    font-size: 12px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+/* Style the button inside the card */
+.card > button {
+    background-color: white;
+    color: #c00c2a;
+    border: none;
+    padding: 8px 15px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* --- 3. Mid Section (Grid) --- */
+.mid-section > h2 {
+    font-size: 20px;
+    margin: 30px 0 15px 0;
+    font-weight: 400;
+}
+
+.explore-grid {
+    display: grid;
+    /* 4 columns of equal width */
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 10px;
+    text-align: center;
+}
+
+/* Style the mid-card container */
+.explore-grid > .mid-card {
+    padding: 15px;
+    border: 1px solid #eee;
+}
+
+.mid-card > img {
+    margin: 10px 0;
+}
+
+/* Select h3 inside .mid-card */
+.mid-card > h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+/* Select p inside .mid-card */
+.mid-card > p {
+    font-size: 11px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* Style the button inside the mid-card */
+.mid-card > button {
+    background: none;
+    color: #c00c2a;
+    border: 1px solid #c00c2a;
+    padding: 5px 10px;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* --- 4. Bottom Section (Flexbox) --- */
+.bottom-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 40px 0;
+}
+
+.bottom-section > .mobile-mockup {
+    width: 300px;
+    height: 200px;
+    object-fit: contain;
+}
+
+.app-download-info > h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.app-download-info > p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.store-links {
+    display: flex;
+    gap: 10px;
+}
+
+/* Style the store link images (Google Play/App Store) */
+.store-links > img {
+    width: 120px;
+    height: auto;
+    cursor: pointer;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ddd;
+    margin: 20px 0;
+}
